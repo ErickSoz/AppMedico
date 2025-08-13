@@ -1,0 +1,59 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="hero">
+    <div class="hero-title">AppMedico</div>
+    <div class="hero-desc">
+        Gestiona tu información médica de forma sencilla, segura y moderna.<br>
+        Accede a tu historial, citas y recetas desde cualquier lugar.
+    </div>
+</div>
+
+<div class="container my-4">
+    <h2 class="h4 text-center mb-4">Accesos rápidos</h2>
+    <div class="row g-3 justify-content-center">
+        <div class="col-6 col-md-4 col-lg-3">
+            <a class="btn btn-outline-primary w-100 py-3" asp-controller="Historial" asp-action="Index">Historial médico</a>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+            <a class="btn btn-outline-primary w-100 py-3" asp-controller="Citas" asp-action="Index">Citas</a>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">       
+            <a class="btn btn-outline-primary w-100 py-3" asp-controller="Recetas" asp-action="Index">Recetas</a>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+            <a class="btn btn-outline-secondary w-100 py-3" asp-area="Identity" asp-page="/Account/Manage/Index">Perfil</a>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+            <a class="btn btn-outline-secondary w-100 py-3" asp-controller="Home" asp-action="Privacy">Privacidad</a>
+        </div>
+    </div>
+</div>
+
+<div class="features-section">
+    <div class="features-title">¿Qué puedes hacer con AppMedico?</div>
+    <div class="features-row">
+        <div class="feature-block">
+            <div class="feature-icon">🩺</div>
+            <div class="feature-title">Historial médico</div>
+            <div class="feature-desc">Consulta y actualiza tus antecedentes y diagnósticos.</div>
+        </div>
+        <div class="feature-block">
+            <div class="feature-icon">📅</div>
+            <div class="feature-title">Citas</div>
+            <div class="feature-desc">Gestiona tus próximas consultas y recordatorios.</div>
+        </div>
+        <div class="feature-block">
+            <div class="feature-icon">💊</div>
+            <div class="feature-title">Recetas</div>
+            <div class="feature-desc">Guarda y revisa tus tratamientos y medicamentos.</div>
+        </div>
+        <div class="feature-block">
+            <div class="feature-icon">🔒</div>
+            <div class="feature-title">Privacidad</div>
+            <div class="feature-desc">Tus datos siempre protegidos y solo para ti.</div>
+        </div>
+    </div>
+</div>
+
